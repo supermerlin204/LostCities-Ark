@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+authors="Merlin204"
+credits="Based on The Lost Cities by McJty. Independently developed and not an official The Lost Cities release."
+
+[[accessTransformers]]
+file="META-INF/accesstransformer.cfg"
+
+[[mixins]]
+config="lostcities_ark.mixins.json"
+
+[[mods]]
+modId="lostcities_ark"
+version="${file.jarVersion}"
+displayName="Lost Cities: Ark"
+description='''
+An independently developed city-generation mod for Minecraft NeoForge, derived from The Lost Cities.
+'''
+
+[[dependencies.lostcities_ark]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.248,21.2)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.lostcities_ark]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1,1.22)"
+    ordering="NONE"
+    side="BOTH"

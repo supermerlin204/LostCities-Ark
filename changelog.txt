@@ -1,0 +1,29 @@
+0.1.0-SNAPSHOT:
+- Adds complete Simplified Chinese localization for the world-generation configuration screen, built-in profiles, commands, and player-facing errors
+- Expands lukewarm and warm ocean coverage across temperate and tropical original terrain
+- Reduces converted deep-cold-ocean coverage so mildly cold terrain becomes ordinary deep ocean
+- Reduces frozen-ocean coverage by reserving converted frozen oceans for the coldest original terrain
+- Allows vanilla fish to spawn throughout qualifying water columns in Lost Cities areas instead of restricting them to Minecraft's fixed Y=50-63 window
+- Persists every newly generated overworld biome as a temperature-appropriate ocean biome while preserving the original biome's terrain, features, and city rules
+- Guarantees the initial default-landscape spawn is an exact safe water-surface position with source water below and clear feet and head space
+- Restricts automatic overworld spawning to the data-pack-extensible `lostcities_ark:natural_fish` whitelist
+- Prevents explosion damage and drowned-area clearing from placing water one block above the overworld sea surface
+- Sets the default-landscape overworld spawn height to the active sea level
+- Speeds up new-chunk generation by avoiding redundant remote terrain sampling while selecting inter-city highway hubs
+- Generates cities directly in the overworld and removes the dedicated city dimension and special-bed teleport route
+- Separates the default 90% city coverage from the 30% building chance, leaving streets and open space between buildings
+- Reduces ocean-shaped terrain in the original generation climate by raising overworld continentalness for normal and Large Biomes worlds
+- Raises the vanilla overworld sea level to Y=140 for newly created normal, Large Biomes, and Amplified worlds
+- Restores water over submerged city roads, parks, and open lots after all late world-generation passes
+- Restores surface water in modified non-city chunks so bridges, highways, scattered buildings, and city borders cannot leave dry underwater holes
+- Removes stale generated block-entity data when later flooded parts replace its block with water
+- Fills building space only below the physical sea level, preventing profile mismatches and underwater holes without flooding above-water floors
+- Disables all `minecraft`-namespace structures without disabling Lost Cities: Ark buildings or other mods' structures
+- Prevents standard-profile cities from generating in original ocean-terrain regions
+- Preserves the vanilla biome-selection pipeline while applying explicit overworld generation overrides
+- Established Lost Cities: Ark as an independent NeoForge mod with the `lostcities_ark` identity
+- Migrated Java packages, resources, registries, configuration paths, commands, network IDs, and built-in data to the new namespace
+- Updated the Minecraft 1.21.1 toolchain to NeoForge 21.1.248, NeoGradle 7.1.38, Parchment 2024.11.17, and Gradle 8.14.2
+- Removed inherited publishing accounts, project IDs, repository metadata, and remote upstream build scripts
+- Migrated legacy language resources to the Minecraft 1.21.1 JSON format
+- Fixed the renamed biome modifier and placed feature links so city generation loads from the new namespace

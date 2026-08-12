@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": "lostcities_ark:lostcities",
+  "step": "raw_generation"
+}
